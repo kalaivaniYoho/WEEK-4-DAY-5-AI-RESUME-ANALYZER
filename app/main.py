@@ -82,7 +82,7 @@ def call_llm(resume, job):
                 "output_tokens": output_tokens,
                 "total_tokens": input_tokens + output_tokens
             }
-            data["estimated_cost_usd"] = round(cost, 8)
+            data["estimated_cost_usd"] = round(cost, 8) if cost is not None else None
             return data
 
         except Exception as error:
@@ -156,5 +156,6 @@ async def analyze_batch(
                 "message": error.detail
             })
     return {"results": results}
+
 
 
