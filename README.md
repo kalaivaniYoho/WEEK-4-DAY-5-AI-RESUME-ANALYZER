@@ -49,3 +49,8 @@ Review results for bias before using them in hiring decisions.
 
 ## Demo
 Follow the checklist in TASK_2 second half/main.py.
+
+## Test coverage
+
+All 7 automated tests passed. Measured code coverage: 78%. Run `py -m pytest tests -v --cov=app` to reproduce.
+
