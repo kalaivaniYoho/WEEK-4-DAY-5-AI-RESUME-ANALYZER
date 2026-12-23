@@ -1,0 +1,133 @@
+[
+  {
+    "candidate_name": "Arun Kumar",
+    "skills": [
+      "Python",
+      "Django",
+      "SQL",
+      "Git"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "BSc Computer Science"
+    ],
+    "strengths": [
+      "Python development"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Priya Sharma",
+    "skills": [
+      "Python",
+      "SQL",
+      "Excel",
+      "Power BI"
+    ],
+    "years_of_experience": 2,
+    "education": [
+      "MSc Statistics"
+    ],
+    "strengths": [
+      "Data analysis"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Rahul Kumar",
+    "skills": [
+      "Java",
+      "Python",
+      "HTML",
+      "CSS"
+    ],
+    "years_of_experience": 4,
+    "education": [
+      "BTech IT"
+    ],
+    "strengths": [
+      "Software development"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Sneha R",
+    "skills": [
+      "Excel",
+      "SQL",
+      "Python",
+      "Tableau"
+    ],
+    "years_of_experience": 1,
+    "education": [
+      "BSc Mathematics"
+    ],
+    "strengths": [
+      "Data analysis"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Vijay Kumar",
+    "skills": [
+      "Python",
+      "Flask",
+      "SQL",
+      "Git",
+      "APIs"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "BTech Computer Science"
+    ],
+    "strengths": [
+      "Python development"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Meena S",
+    "skills": [
+      "Python",
+      "Excel",
+      "SQL",
+      "Power BI",
+      "Statistics"
+    ],
+    "years_of_experience": 3,
+    "education": [
+      "MSc Data Science"
+    ],
+    "strengths": [
+      "Data analysis"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": "Karthik R",
+    "skills": [
+      "Python",
+      "Django",
+      "SQL",
+      "Git"
+    ],
+    "years_of_experience": 5,
+    "education": [
+      "BE Computer Science"
+    ],
+    "strengths": [
+      "Python development"
+    ],
+    "gaps": []
+  },
+  {
+    "candidate_name": null,
+    "skills": [],
+    "years_of_experience": null,
+    "education": [],
+    "strengths": [],
+    "gaps": [
+      "Empty resume"
+    ]
+  }
+]

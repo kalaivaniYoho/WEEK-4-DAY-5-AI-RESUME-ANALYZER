@@ -1,0 +1,21 @@
+AI Resume Analyzer - Golden Set Evaluation
+
+Resume records: 8
+Records with candidate name and skills: 7
+
+Extraction precision: Not measured
+Extraction recall: Not measured
+
+Reason:
+The current extracted JSON is not an independently labelled
+ground-truth dataset. Comparing it against itself would produce
+misleading accuracy results.
+
+Average score difference across two deterministic keyword runs: 0.00
+
+The identical result confirms repeatability of the keyword scoring
+method. It does not prove LLM extraction accuracy.
+
+Next evaluation improvement:
+Use independently reviewed expected skills for all eight resumes,
+then compare actual extracted skills against those labels.

@@ -1,0 +1,18 @@
+AI Resume Analyzer - Demo
+
+Start server:
+py -m uvicorn app.main:app --reload
+
+Open API documentation:
+http://127.0.0.1:8000/docs
+
+Demonstrate:
+- Upload a resume and enter a job description.
+- Show structured analysis and score.
+- Show token usage and estimated cost.
+- Demonstrate an unsupported file error.
+- Show the health endpoint.
+
+Discuss:
+The analyzer can make mistakes, so human review is required.
+Use job-related criteria and check for bias regularly.
